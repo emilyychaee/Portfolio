@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Work | Emily Chae</title>
+  <meta name="description" content="Selected work by Emily Chae, including analytics dashboards and automation projects." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Go to homepage">EC</a>
+    <nav class="top-nav" aria-label="Main navigation">
+      <a href="work.html" class="active" aria-current="page">Work</a>
+      <a href="about.html">About</a>
+      <a href="experience.html">Experience</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="section-label" data-reveal>02 / Selected work</div>
+      <div class="work-list">
+        <article class="project" data-reveal>
+          <a class="project-link" href="#" aria-label="View Market Intelligence Hub project">
+            <div class="project-index">01</div>
+            <div>
+              <h2>Market Intelligence Hub</h2>
+              <p>Power BI intelligence layer unifying Kline, Complete Beauty, and Profitero data for market share, growth, and competitor tracking.</p>
+            </div>
+            <div class="project-meta">
+              <span>Power BI</span>
+              <span>DAX</span>
+              <span>Databricks SQL</span>
+            </div>
+          </a>
+        </article>
+
+        <article class="project" data-reveal>
+          <a class="project-link" href="#" aria-label="View Sally Beauty automation project">
+            <div class="project-index">02</div>
+            <div>
+              <h2>Sally Beauty Holdings Automation</h2>
+              <p>Python and Excel automation that standardized quarterly and annual financial reporting across net sales, categories, channels, and stores.</p>
+            </div>
+            <div class="project-meta">
+              <span>Python</span>
+              <span>openpyxl</span>
+              <span>Excel</span>
+            </div>
+          </a>
+        </article>
+
+        <article class="project" data-reveal>
+          <a class="project-link" href="#" aria-label="View Training ROI dashboard project">
+            <div class="project-index">03</div>
+            <div>
+              <h2>Training ROI Dashboard</h2>
+              <p>Scenario dashboard modeling sales productivity, margin, training cost, and ROI per salesperson to support human-capital decisions.</p>
+            </div>
+            <div class="project-meta">
+              <span>Power BI</span>
+              <span>Forecasting</span>
+              <span>ROI Modeling</span>
+            </div>
+          </a>
+        </article>
+
+        <article class="project" data-reveal>
+          <a class="project-link" href="#" aria-label="View Airbnb LA analysis project">
+            <div class="project-index">04</div>
+            <div>
+              <h2>Airbnb LA Market Analysis</h2>
+              <p>Post-COVID supply and demand analysis tracking listing entry, exit, re-entry, and review-based demand changes across Los Angeles.</p>
+            </div>
+            <div class="project-meta">
+              <span>Python</span>
+              <span>Stats</span>
+              <span>EDA</span>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Emily Chae</p>
+    <a href="index.html">Back to top ↑</a>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
